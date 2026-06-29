@@ -1,0 +1,92 @@
+/*RESETEO DE ESTILOS*/
+*{
+    margin: 0;
+    padding: 0;
+    border: 0;
+    box-sizing: border-box;
+}
+.body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/*CABECERA*/
+.header {
+    /*ESTILOS CONTRUCCION*/
+    background-color: #da8989;
+    border: 2px solid #ccc;
+    width: 100%;
+    height: 80px margin 0px auto;
+    /*ESTILOS DE ALINEACION*/
+    margin: 0%px auto;
+    padding: 5px;
+    /*ESTILOS DE CONTENIDO*/
+    text-align: center;
+    color: #ffffff;
+
+}
+
+/*CONTENIDO*/
+.content {
+    /*ESTILOS DE CONTRUCCION*/
+    background-color: #565050;
+    border: 2px solid #ccc;
+    width: 100%;
+    height: 80px margin 0px auto;
+    /*ESTILOS DE ALINEACION*/
+    margin: 0px auto;
+    padding: 25px;
+
+    
+    color: #ffffff;
+
+}
+
+.footer {
+    background-color: #241f1f;
+    border: 2px solid #ccc;
+    width: 100%;
+    height: 80px margin 0px auto;
+    padding: 10px;
+
+    text-align: center;
+    color: #ffffff;
+
+}
+.MENU{
+    margin-left: 10%;
+}
+.menu-lista:hover{
+    font-size: 20px;
+    color: aqua;
+}
+.subtitulo{
+    margin-top: 20px;
+}
+.parrafo{
+    background: rgb(35, 172, 149, 1);
+    border: 5px solid rgb(78, 116, 211, 2);
+    border-radius: 10px;
+    padding: 10px;
+}
+.parrafo1{
+    text-align: left;
+}
+.parrafo2{
+    text-align: right;
+}
+.parrafo3 {
+    text-align: center;
+}
+h2{
+    margin-top: 20px;
+}
+.listas{
+    margin-left: 10px;
+}
+.img{
+    border: 2px solid rgb(0, 128, 128, 1);
+    border-radius: 30px;
+    width: 100px;
+    height: 50px;
+
+}
